@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Link Swiper's CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="Untitled-2.png">
+    <title>Mo stor</title>
+</head>
+<body>
+
+    <div class="car">
+        <div class="top-car">
+            <h2>cart items: <span class="span-top"></span></h2>
+            <button onclick="close_open_list()" class="close-car"><i class="fa-regular fa-circle-xmark"></i></button>
+        </div>
+
+        <div class="main-car" id="main_car">
+        </div>
+
+
+        <div class="footer-car">
+            <div class="total-car">
+                <p>subtotal</p>
+                <span class="totalcar">0</span> 
+            </div>
+            <div class="button-total">
+            <a href="chackout.html"><button>checkout</button></a>
+            <button onclick="close_open_list()">shop more</button>
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <header>
+        <div class="top-header">
+            <div class="container">
+                <a href="#" class="logo" ><img src="Untitled-2.png" ></a>
+                <form>
+                    <div class="box">
+                    <select >
+                        <option value="All categroies">All categroies</option>
+                        <option value="Electronics & Digita">Electronics & Digita</option>
+                        <option value="phones & tablet">phones & tablet</option>
+                        <option value="fashion & clothings">fashion & clothings</option>
+                        <option value="telivsion & Monitor">telivsion & Monitor</option>
+                        <option value="Jewelry & watches">Jewelry & watches</option>
+                        <option value="washing Machine">washing Machine</option>
+                        <option value="toys & Hobbies">toys & Hobbies</option>
+                    </select>
+                    </div>
+                    <input type="text" id="search" placeholder="search for prodcuts" required >
+                    <button type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+
+                <div class="icons">
+                    <div class="icon">
+                        <i class="fa-regular fa-heart"></i>
+                        <span>0</span>
+                    </div>
+                    <div onclick="close_open_list()" class="icon">
+                        <i  class="fa-solid fa-cart-shopping"></i>
+                        <span class="nambercar">0</span> 
+                    </div>
+                </div>
+            </div>
+        </div>
+
+<div class="bottom-header">
+    <div class="containe">
+        <div class="notes" onclick="nav()"><i class="fa-solid fa-bars"></i></div>
+        <nav>
+            <div class="category-nav" onclick="lists()">
+                <div class="button-category">
+                <i class="fa-solid fa-bars"></i>
+                <p>Browse category</p>
+                <i class="fa-solid fa-arrow-down"></i>
+                </div>
+                <div class="nav-list">
+                    <a href="#">top 10 offers</a>
+                    <a href="#">phones & tablet</a>
+                    <a href="#">fashion & clothings</a>
+                    <a href="#">telivsion & Monitor</a>
+                    <a href="#">Jewelry & watches</a>
+                    <a href="#">toys & Hobbies</a>
+                </div>
+            </div>
+                <ul id="ul">
+                <li><a href="index.html" class="first">home</a></li>
+                <li><a href="#">about</a></li>
+                <li><a href="#">accesories</a></li>
+                <li><a href="#">blog</a></li>
+                <li><a href="#">contanct</a></li>
+                </ul>
+        </nav>
+                <div class="login-signup">
+                <a href="logn.html">login <i class="fa-solid fa-right-to-bracket"></i></a>
+                <a href="singin.html">sign up <i class="fa-solid fa-user-plus"></i></a>
+                </div>
+    </div>
+
+</div>
+</header>
+
+
+<div class="checkout">
+
+        <div class="container-item">
+
+            <div class="part-item">
+                <h2>order summary</h2>
+                <div class="items-container" id="checkoutItem">
+
+
+                        </div>
+                        <div class="price-item">
+                            <div class="sup">
+                                <h4>suptotal</h4>
+                                <p id="sup">0</p>
+                            </div>
+                            <div class="sup" >
+                                <h4>shippnig</h4>
+                                <p>20$</p>
+                            </div>
+                            <div class="sup" >
+                                <h4>total</h4>
+                                <p id="total">0</p>
+                            </div>
+                        </div>
+                        <button class="placeorder">place order</button>
+            </div>
+
+            <div class="partform">
+                <div class="former">
+                    <h2>Delivery address</h2>
+                    <form action="">
+                        <label for="">email</label>
+                        <input type="email" placeholder="enter your email" required>
+
+                        <label for="">name</label>
+                        <input type="text" placeholder="enter your name" required>
+
+                        <label for="">address</label>
+                        <input type="text" placeholder="enter your address" required>
+                        <label for="">phone</label>
+                        <input type="number" placeholder="enter your phone" required>
+                    </form>
+                </div>
+                <div class="formertwo">
+                    <h2>coupon code</h2>
+                    <form action="">
+                        <label for="">coupon code</label>
+                        <input type="email" placeholder="enter your coupon code" required>
+                    </form>
+                    <button>Apply code</button>
+                </div>
+
+            </div>
+
+            </div>
+</div>
+
+
+    <footer>
+        <div class="container-footer">
+        <div class="footer-img">
+            <a href="#"><img src="img/white_logo.png"></a>
+            <p>Lorem ipsum dolor sit amet consectetur 
+            adipisicing elit. Deleniti error
+            esse asperiores sapiente eos nulla!</p>
+            <div class="icon-logo">
+                <a href="#"><i class="fa-solid fa-phone"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+        <div class="container-text-footer">
+            <div class="box-text-footer">
+                <h2>find it fast</h2>
+                <ul>
+                    <li><a href="#">laptop & computers</a></li>
+                    <li><a href="#">smart phones & tablets</a></li>
+                    <li><a href="#">tv & audio</a></li>
+                    <li><a href="#">appliances</a></li>
+                    <li><a href="#">Jewelry & watches</a></li>
+                </ul>
+            </div>
+            <div class="box-text-footer">
+                <h2>find it fast</h2>
+                <ul>
+                    <li><a href="#">laptop & computers</a></li>
+                    <li><a href="#">smart phones & tablets</a></li>
+                    <li><a href="#">tv & audio</a></li>
+                    <li><a href="#">appliances</a></li>
+                    <li><a href="#">Jewelry & watches</a></li>
+                </ul>
+            </div>
+            <div class="box-text-footer">
+                <h2>find it fast</h2>
+                <ul>
+                    <li><a href="#">laptop & computers</a></li>
+                    <li><a href="#">smart phones & tablets</a></li>
+                    <li><a href="#">tv & audio</a></li>
+                    <li><a href="#">appliances</a></li>
+                    <li><a href="#">Jewelry & watches</a></li>
+                </ul>
+            </div>
+        </div>
+        </div>
+        <div class="end-footer">
+            <div class="container-footer">
+            <div class="text-end">
+            <p>&copy;<span>Rada stores..</span> All Rights Reserved. </p>
+            </div>
+            <div class="card-end">
+                <img src="img/payment_method.png">
+            </div>
+            </div>
+
+        </div>
+    </footer>
+
+    
+    
+
+
+
+
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="items-home.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
